@@ -1,0 +1,11 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+dist
+yarn-error.log
+.media
+# Glide test reports
+tests/ae/*-report.txt
+tests/ae/ae-report.txt

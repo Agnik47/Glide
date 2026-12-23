@@ -1,0 +1,59 @@
+/* Glide global styles. Surface colours are set by lib/theme.ts from AE's skin. */
+:root {
+  --bg: #232323;
+  --well: #191919;
+  --surface: #2c2c2c;
+  --surface-2: #353535;
+  --border: #3d3d3d;
+  --grid: rgba(255, 255, 255, 0.055);
+  --text: #d6d6d6;
+  --text-dim: #8b8b8b;
+
+  /* Glide accent: mint */
+  --accent: #3ee6a8;
+  --accent-glow: rgba(62, 230, 168, 0.55);
+  --accent-2: #7aa7ff;
+  --on-accent: #0b2a1f;
+  --curve: #f2f2f2;
+  --warn: #f5c451;
+  --danger: #ff6b6b;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+input,
+textarea {
+  user-select: text;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 1px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-dim);
+}
